@@ -3,6 +3,7 @@
 An offline-first personal finance application built with Kotlin, Jetpack Compose, Room Database and MVVM architecture.
 
 ## Features
+
 - Add, edit and delete income and expense transactions
 - Categorize transactions
 - Monthly income, expense and balance summary
@@ -14,6 +15,7 @@ An offline-first personal finance application built with Kotlin, Jetpack Compose
 - Local JSON backup and restore
 
 ## Tech Stack
+
 - Kotlin
 - Jetpack Compose
 - Material 3
@@ -21,23 +23,13 @@ An offline-first personal finance application built with Kotlin, Jetpack Compose
 - MVVM Architecture
 - Repository Pattern
 - Kotlin Coroutines and Flow
-- Android Storage Access Framework
 
 ## Screenshots
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### Add Expense
-![Add Expense](screenshots/add-expense.png)
-
-### Transactions
-![Transactions](screenshots/transactions.png)
-
-### Monthly Summary
-![Monthly Summary](screenshots/budget.png)
+<!-- Add screenshots here -->
 
 ## How to Run
+
 1. Clone this repository.
 2. Open the project in Android Studio.
 3. Use JDK 17.
@@ -45,10 +37,5 @@ An offline-first personal finance application built with Kotlin, Jetpack Compose
 5. Run the application.
 
 ## Data and Privacy
-All transaction data is stored locally using Room Database. No account or custom backend is required.
 
-## Future Improvements
-- Recurring transactions
-- Category-wise analytics
-- Automated unit and UI tests
-- Optional encrypted backup
+All transaction data is stored locally using Room Database. No custom backend is required.
