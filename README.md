@@ -26,18 +26,14 @@ An offline-first personal finance application built with Kotlin, Jetpack Compose
 
 ## Screenshots
 
-screenshots/add-expense.jpeg
-screenshots/budget.jpeg
-screenshots/dashboard.jpeg
-screenshots/transaction.jpeg
+<!-- Add screenshots here -->
 
 ## How to Run
 
-1. Clone this repository.
-2. Open the project in Android Studio.
-3. Use JDK 17.
-4. Sync Gradle.
-5. Run the application.
+1. Open the project in Android Studio.
+2. Use JDK 17.
+3. Sync Gradle.
+4. Run the application.
 
 ## Data and Privacy
 
