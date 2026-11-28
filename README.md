@@ -26,7 +26,10 @@ An offline-first personal finance application built with Kotlin, Jetpack Compose
 
 ## Screenshots
 
-<!-- Add screenshots here -->
+screenshots/add-expense.jpeg
+screenshots/budget.jpeg
+screenshots/dashboard.jpeg
+screenshots/transaction.jpeg
 
 ## How to Run
 
