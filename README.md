@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Expense Tracker – Android (Kotlin)
 
 An offline-first personal finance application built with Kotlin, Jetpack Compose, Room and MVVM.
@@ -41,3 +42,7 @@ All transaction data is stored locally in the app's Room database. No account, c
 - Add category-wise analytics and chart legends
 - Add automated unit and UI tests
 - Add optional encrypted backup
+=======
+# ExpenseTracker-Android
+A modern Android expense tracker built with Kotlin and Jetpack Compose, featuring income and expense management, category-wise tracking, monthly summaries, budget alerts, interactive charts, and local data storage using Room.
+>>>>>>> 4f087393e100d243a96fac495275f702e8d21ce1
